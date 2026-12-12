@@ -1,0 +1,152 @@
+﻿/* =========================================
+   STERIDA - NAVBAR TEMA BIRU
+========================================= */
+
+body {
+    padding-top: 76px;
+}
+
+.navbar.fixed-top {
+    min-height: 76px;
+    padding: 10px 0;
+    background: #17324D !important;
+    border-bottom: 1px solid rgba(255,255,255,.10);
+    box-shadow: 0 4px 18px rgba(23,50,77,.13);
+    z-index: 1030;
+}
+
+.navbar .container {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .brand-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar .brand-logo {
+    width: 43px;
+    height: 52px;
+    padding: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFFFFF;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.navbar .brand-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.navbar .brand-name {
+    color: #FFFFFF;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.navbar .brand-name span {
+    color: #79C8F2;
+}
+
+.navbar .navbar-nav {
+    align-items: center;
+    gap: 25px !important;
+}
+
+.navbar .nav-link {
+    position: relative;
+    padding: 10px 0 !important;
+    color: #DCEAF2 !important;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color .2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #79C8F2 !important;
+}
+
+.navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 3px;
+    width: 0;
+    height: 2px;
+    background: #79C8F2;
+    transition: width .2s ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+    width: 100%;
+}
+
+.navbar .btn-register {
+    padding: 11px 19px;
+    border: 1px solid #329BD3;
+    border-radius: 7px;
+    background: #329BD3;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .2s ease;
+}
+
+.navbar .btn-register:hover {
+    background: #2385BA;
+    border-color: #2385BA;
+    color: #FFFFFF;
+    transform: translateY(-1px);
+}
+
+.navbar .navbar-toggler {
+    border: 1px solid rgba(255,255,255,.4);
+    padding: 7px 10px;
+}
+
+.navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(121,200,242,.2);
+}
+
+@media (max-width: 991px) {
+    .navbar .navbar-collapse {
+        padding: 16px 0 10px;
+    }
+
+    .navbar .navbar-nav {
+        align-items: stretch;
+        gap: 8px !important;
+    }
+
+    .navbar .nav-link {
+        display: inline-block;
+    }
+
+    .navbar .btn-register {
+        display: inline-block;
+        margin-top: 5px;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar .brand-logo {
+        width: 37px;
+        height: 45px;
+    }
+
+    .navbar .brand-name {
+        font-size: 20px;
+    }
+}

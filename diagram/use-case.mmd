@@ -1,0 +1,23 @@
+flowchart LR
+    Calon["Calon Peserta Didik"]
+
+    subgraph Sistem["Sistem PPDB STERIDA"]
+        A(["Melihat halaman utama"])
+        B(["Melihat informasi PPDB"])
+        C(["Mengisi formulir"])
+        D(["Melakukan validasi data"])
+        E(["Melihat konfirmasi pendaftaran"])
+        F(["Mengirim pendaftaran"])
+        G(["Menyimpan data pendaftaran"])
+        H(["Melihat hasil pendaftaran"])
+    end
+
+    Calon --- A
+    Calon --- B
+    Calon --- C
+    Calon --- E
+    Calon --- F
+    Calon --- H
+
+    C -.-> D
+    F -.-> G

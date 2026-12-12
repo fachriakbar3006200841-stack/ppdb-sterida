@@ -1,0 +1,19 @@
+flowchart TB
+    A([Calon Peserta Didik]) --> B[Buka Halaman Utama]
+    B --> C[Lihat Informasi PPDB]
+    C --> D[Buka Formulir Pendaftaran]
+    D --> E[Isi Data Pendaftaran]
+    E --> F[Validasi JavaScript]
+    F --> G{Data Valid?}
+    G -- Tidak --> E
+    G -- Ya --> H[Lihat Modal Konfirmasi]
+    H --> I{Setuju Mengirim?}
+    I -- Tidak --> E
+    I -- Ya --> J[Kirim Data ke PHP]
+    J --> K[Validasi Server]
+    K --> L{NISN Sudah Terdaftar?}
+    L -- Ya --> M[Tampilkan Pesan Gagal]
+    L -- Tidak --> N[Simpan Data ke Database]
+    N --> O[Tampilkan Halaman Berhasil]
+    M --> E
+    O --> P([Selesai])

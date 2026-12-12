@@ -1,0 +1,23 @@
+flowchart TD
+    A([Mulai]) --> B[Pengguna membuka formulir]
+    B --> C[Mengisi data pendaftaran]
+    C --> D[JavaScript memvalidasi data]
+    D --> E{Data lengkap dan valid?}
+    E -- Tidak --> F[Tampilkan kesalahan validasi]
+    F --> C
+    E -- Ya --> G[Tampilkan ringkasan konfirmasi]
+    G --> H{Pengguna menyetujui?}
+    H -- Tidak --> C
+    H -- Ya --> I[Kirim formulir menggunakan POST]
+    I --> J[PHP menerima data]
+    J --> K[PHP memvalidasi data]
+    K --> L{Data server valid?}
+    L -- Tidak --> M[Tampilkan pesan gagal]
+    L -- Ya --> N[Periksa NISN di database]
+    N --> O{NISN sudah ada?}
+    O -- Ya --> M
+    O -- Tidak --> P[INSERT data dengan prepared statement]
+    P --> Q[Simpan informasi hasil ke session]
+    Q --> R[Redirect ke halaman hasil.php]
+    R --> S[Tampilkan nomor pendaftaran dan data]
+    S --> T([Selesai])
